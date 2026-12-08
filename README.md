@@ -22,9 +22,9 @@
 
 # \### 🔍 Research \& Contributions
 
-# \- \*\*Home Assistant:\*\* Reported a CI/CD vulnerability (Docker Socket Escape) discovered by NEXUS. (\[GHSA-qfvf-xjwc-6j59](https://github.com/home-assistant/core/security/advisories/GHSA-qfvf-xjwc-6j59))
+# \-  \*\*Home Assistant:\*\* Reported a potential CI/CD hardening issue (Docker Socket mount) identified by NEXUS. The maintainers clarified it was an intended architectural design for their ephemeral runners. Successfully went through the responsible disclosure process and received official credit in the advisory. (\[GHSA-qfvf-xjwc-6j59](https://github.com/home-assistant/core/security/advisories/GHSA-qfvf-xjwc-6j59))
 
-# \- \*\*Apache Superset:\*\* Analyzed SSTI vulnerabilities in Jinja2 template rendering.
+# \- \*\*Apache Superset:\*\* Traced a potential SSTI flow to Jinja2's `env.from\_string()`. The Apache Security team confirmed it was mitigated by their `SandboxedEnvironment`. This responsible disclosure led to a new context-aware rule in NEXUS to reduce future false positives.
 
 # 
 
