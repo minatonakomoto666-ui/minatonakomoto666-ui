@@ -1,39 +1,23 @@
-# \# Hi, I'm Minato Nakomoto 👋
+# Hi, I'm Minato Nakomoto 👋
 
-# 
+I am an **Independent Security Researcher** and **Tool Builder** with 9 years of programming experience. I specialize in static analysis, compiler design, and application security (AppSec).
 
-# I am an \*\*Independent Security Researcher\*\* and \*\*Tool Builder\*\* with 9 years of programming experience. I specialize in static analysis, compiler design, and application security (AppSec).
+### 🛠️ What I Build
 
-# 
+I don't just use security tools; I build them from scratch. My flagship project is **NEXUS**, a proprietary SAST engine built in pure Python that features:
 
-# \### 🛠️ What I Build
+- Cross-file Taint Analysis.
+- AST-based payload reconstruction.
+- Context-aware false positive reduction.
+- 100% precision on my custom benchmark suite (141 cases: 70 vulnerable, 71 safe).
 
-# I don't just use security tools; I build them from scratch. My flagship project is \*\*NEXUS\*\*, a proprietary SAST engine built in pure Python that features:
+### 🔍 Research & Contributions
 
-# \- Cross-file Taint Analysis.
+- **Home Assistant:** Flagged a Docker Socket mount identified by NEXUS. Honest outcome: it was a false positive — the maintainers clarified it was intended design for their ephemeral runners. That lesson became a context-aware rule in NEXUS for auto-generated files.
+- **Apache Superset:** Traced a potential SSTI flow to Jinja2's `env.from_string()`. The Apache Security team confirmed it was mitigated by their `SandboxedEnvironment`. This responsible disclosure led to a new context-aware rule in NEXUS to reduce future false positives.
 
-# \- AST-based payload reconstruction.
+### 🧠 Technical Skills
 
-# \- Context-aware false positive reduction.
-
-# \- 100% precision on my custom benchmark suite.
-
-# 
-
-# \### 🔍 Research \& Contributions
-
-# \-  \*\*Home Assistant:\*\* Reported a potential CI/CD hardening issue (Docker Socket mount) identified by NEXUS. The maintainers clarified it was an intended architectural design for their ephemeral runners. Successfully went through the responsible disclosure process and received official credit in the advisory. (\[GHSA-qfvf-xjwc-6j59](https://github.com/home-assistant/core/security/advisories/GHSA-qfvf-xjwc-6j59))
-
-# \- \*\*Apache Superset:\*\* Traced a potential SSTI flow to Jinja2's `env.from\_string()`. The Apache Security team confirmed it was mitigated by their `SandboxedEnvironment`. This responsible disclosure led to a new context-aware rule in NEXUS to reduce future false positives.
-
-# 
-
-# \### 🧠 Technical Skills
-
-# \- \*\*Languages:\*\* Python (Advanced AST, Async, Multithreading), JavaScript/TypeScript, Shell.
-
-# \- \*\*Security:\*\* SAST, DAST, Taint Analysis, OSV Integration, CI/CD Security, Threat Modeling.
-
-# \- \*\*Concepts:\*\* Compilers, Static Analysis, Data Flow Graphs, Method Resolution Order (MRO).
-
-#
+- **Languages:** Python (Advanced AST, Async, Multithreading), JavaScript/TypeScript, Shell.
+- **Security:** SAST, DAST, Taint Analysis, OSV Integration, CI/CD Security, Threat Modeling.
+- **Concepts:** Compilers, Static Analysis, Data Flow Graphs, Method Resolution Order (MRO).
