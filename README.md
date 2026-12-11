@@ -38,11 +38,5 @@
 
 # 
 
-# \### 💼 Open to Opportunities
-
-# I am currently looking for roles as a \*\*Security Engineer\*\*, \*\*AppSec Engineer\*\*, or \*\*Static Analysis Researcher\*\*. I prefer asynchronous communication or written technical assessments.
-
-# 
-
 # 📫 \*\*Contact:\*\* minatonakomoto666@gmail.com
 
