@@ -36,7 +36,4 @@
 
 # \- \*\*Concepts:\*\* Compilers, Static Analysis, Data Flow Graphs, Method Resolution Order (MRO).
 
-# 
-
-# 📫 \*\*Contact:\*\* minatonakomoto666@gmail.com
-
+#
